@@ -27,7 +27,7 @@ Before running the SmartCode Assistant, ensure you have the following installed:
 
 1. **Clone or download the project files**
    ```bash
-   git clone <your-repository-url>
+   git clone <git remote add origin https://github.com/Atish019/SmartCode-Assistant.git>
    cd SmartCode-Assistant
    ```
 
